@@ -6,8 +6,8 @@
   3. Ganti nama brand setelah nama final ditentukan.
 */
 const SITE_CONFIG = {
-  brandName: "STUDIO.",
-  whatsappNumber: "628xxxxxxxxxx"
+  brandName: "MyHtml4You",
+  whatsappNumber: "085717822811"
 };
 
 document.querySelectorAll("[data-brand]").forEach(el => {
