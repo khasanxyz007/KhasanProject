@@ -7,7 +7,7 @@
 */
 const SITE_CONFIG = {
   brandName: "MyHtml4You",
-  whatsappNumber: "6285717822811"
+  whatsappNumber: "6285727374623"
 };
 
 document.querySelectorAll("[data-brand]").forEach(el => {
